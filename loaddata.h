@@ -1,6 +1,5 @@
-// requests.h - shared helper: load a request file made by testsetgen.py
-// Usage: #include "requests.h"
-// vector<int> reqs = loadRequests("data/random.txt");
+// shared helper: load a request file made by testsetgen.py
+// Usage: vector<int> reqs = loadRequests("data/random.txt");
 #ifndef LOADDATA_H
 #define LOADDATA_H
 
