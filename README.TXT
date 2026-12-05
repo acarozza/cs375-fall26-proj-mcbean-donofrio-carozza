@@ -1,1 +1,1 @@
-Team members: Andrew McBean, Christopher D'Onofrio, Ashley Carozza
+Team members: Andrew McBean, Christopher D'Onofrio, and Ashley Carozza
