@@ -13,7 +13,7 @@ using namespace std;
 // Each LRU version - takes the requests and cache size k, returns # of misses
 // Uncomment once file/implementations are done
 int arrayLRU(const vector<int>& reqs, int k); // Ashley
-// int heapLRU(const vector<int>& reqs, int k); // Chris
+int heapLRU(const vector<int>& reqs, int k); // Chris
 // int listLRU(const vector<int>& reqs, int k); // Andrew
 
 struct Version {
@@ -24,7 +24,7 @@ struct Version {
 //Uncomment once files are added to Makefile
 vector<Version> versions = {
 	{"array", arrayLRU},
-	// {"heap", heapLRU},
+	{"heap", heapLRU},
 	// {"list", listLRU,
 };
 
