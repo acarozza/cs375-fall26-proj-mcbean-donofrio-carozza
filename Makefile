@@ -5,7 +5,7 @@ CXX = g++
 CXXFLAGS = -O2 -std=c++17 -Wall
 
 # NEED TO EDIT ONCE OTHER FILES ARE DONE
-SRCS = driver.cpp array_lru.cpp heap_lru.cpp
+SRCS = driver.cpp array_lru.cpp heap_lru.cpp list_lru.cpp
 
 driver: $(SRCS) loaddata.h
 	$(CXX) $(CXXFLAGS) $(SRCS) -o driver

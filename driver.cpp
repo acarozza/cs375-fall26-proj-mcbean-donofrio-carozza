@@ -14,7 +14,7 @@ using namespace std;
 // Uncomment once file/implementations are done
 int arrayLRU(const vector<int>& reqs, int k); // Ashley
 int heapLRU(const vector<int>& reqs, int k); // Chris
-// int listLRU(const vector<int>& reqs, int k); // Andrew
+int listLRU(const vector<int>& reqs, int k); // Andrew
 
 struct Version {
 	string name;
@@ -25,7 +25,7 @@ struct Version {
 vector<Version> versions = {
 	{"array", arrayLRU},
 	{"heap", heapLRU},
-	// {"list", listLRU,
+	{"list", listLRU},
 };
 
 vector<string> datasets = {"random", "loop", "hot_50", "hot_70", "hot_90", "hot_99"};
