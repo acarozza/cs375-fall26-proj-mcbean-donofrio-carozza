@@ -34,7 +34,7 @@ def by_hit_rate(row):
 	return row["hit_rate"]
 
 # Graph 1: running time vs. cache size, one line per version
-# Uses loop.txt (every request is a miss) so eviction cost is fully exposed
+# Uses loop.txt (every request is a miss) so eviction cost is genuinely seen
 plt.figure()
 for v in versions:
 	points = []
