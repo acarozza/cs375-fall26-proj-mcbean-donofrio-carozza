@@ -1,7 +1,6 @@
 // runs every LRU version on every dataset and cache size, times them,
 // checks they agree (same number misses), and then saves the results in csv (results.csv)
-// Run: ./driver (3 runs per test, averaged)
-//	./driver (1 run per test, faster for quick checks)
+// To run: ./driver (3 runs per test, averaged), ./driver (1 run per test, faster for quick checks)
 #include <chrono>
 #include <cstdio>
 #include <cstdlib>
@@ -11,7 +10,6 @@
 using namespace std;
 
 // Each LRU version - takes the requests and cache size k, returns # of misses
-// Uncomment once file/implementations are done
 int arrayLRU(const vector<int>& reqs, int k); // Ashley
 int heapLRU(const vector<int>& reqs, int k); // Chris
 int listLRU(const vector<int>& reqs, int k); // Andrew
@@ -21,7 +19,6 @@ struct Version {
 	int (*run)(const vector <int>&, int);
 };
 
-//Uncomment once files are added to Makefile
 vector<Version> versions = {
 	{"array", arrayLRU},
 	{"heap", heapLRU},
