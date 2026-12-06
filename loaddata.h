@@ -1,5 +1,4 @@
 // shared helper: load a request file made by datagen.py
-// Usage: vector<int> reqs = loadRequests("data/random.txt");
 #ifndef LOADDATA_H
 #define LOADDATA_H
 
