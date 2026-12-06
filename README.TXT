@@ -16,5 +16,5 @@ Reproducing our results:
 The datasets used in our presentation are already in data/. 
 To regenerate them (the seed is fixed, so the files come out identical!):
       python3 datagen.py
-Our presentation results are in final_results.csv. 
+Our results are in results.csv. 
 Miss counts will match exactly, but timings will vary by machine.
