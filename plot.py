@@ -1,5 +1,5 @@
-# makes results graphs from driver's CSV output
-# usage: python3 plot.py (reads results.csv)
+# Makes results graphs from driver's CSV output
+# To use: python3 plot.py (reads results.csv)
 
 import csv
 import sys
